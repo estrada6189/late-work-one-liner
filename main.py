@@ -7,8 +7,8 @@ defaulting to /output/entry.txt.
 import os
 
 LINE = (
-    "Sorry I'm late, my cat vomited directly into my only clean shoes at 7:42 "
-    "this morning and my backup pair still had rainwater in them from yesterday."
+    "Sorry I'm late — my cat threw up in my only clean shoes at 7:42, "
+    "and the backup pair was still full of yesterday's rainwater."
 )
 
 

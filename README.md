@@ -6,9 +6,9 @@
 
 An entry for the [One Line: The Funniest Excuse for Being Late to Work](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-f6f37e61) bounty on make.fun: a single funniest one-line excuse for being late to work.
 
-> Sorry I'm late, my cat vomited directly into my only clean shoes at 7:42 this morning and my backup pair still had rainwater in them from yesterday.
+> Sorry I'm late — my cat threw up in my only clean shoes at 7:42, and the backup pair was still full of yesterday's rainwater.
 
-**Verified character count: 148 characters** (single line, within the 1-160 limit).
+**Verified character count: 125 characters** (single line, within the 1-160 limit).
 
 ## Explanation
 
@@ -50,3 +50,5 @@ How the pairwise specificity rounds went:
 - Candidate 9 (dad crying at the gas station, "again") is the most quietly sad line in the field and nearly survived on that personal edge, but its punchline is the word "again" — a smaller turn than the physical traps in the semifinalists.
 - In the semifinal, candidate 7 (politely driving to the cemetery) beat candidate 5: the funeral procession is darker, the politeness is a character detail, and the cemetery is a stronger final image than the oranges. Candidate 8 (locked on the balcony in a towel, negotiating for chocolate) beat candidate 1 (keys in the toilet, salad tongs): both are child-caused traps, but the towel plus the negotiation gives candidate 8 a second beat that candidate 1's single retrieval lacks.
 - In the final, candidate 6 beat candidate 8 and candidate 7. The balcony and the cemetery are both strong scenes, but each is a single mishap. Candidate 6 stacks two concrete misfortunes with a timestamp — vomit in the only clean shoes at 7:42, then a backup pair still full of yesterday's rainwater — so the excuse has no exit: every way out is disgusting or wet. That trapped, specific, slightly gross double-bind felt the most real of the ten, and it ends on its most physical image.
+
+The winning line was then sharpened once more (148 → 125 characters): "vomited directly into" became the blunter, faster "threw up in", the filler "this morning" was cut so the 7:42 timestamp does that work alone, and "still had rainwater in them from yesterday" became "was still full of yesterday's rainwater" — "full" makes the backup pair an active second disaster rather than a damp inconvenience, and the line now lands on "rainwater" with nothing trailing after it.
